@@ -68,6 +68,18 @@ Faster knowledge discovery and reduced need to maintain separate systems for eve
 | Deadlocks | Identify transaction contention |
 
 
+| Area | Benefit |
+|---|---|
+| Infrastructure | Less database infrastructure administration |
+| Performance | Faster transactional workloads |
+| Availability | Automated failover |
+| Scalability | Read pool expansion |
+| Recovery | Automated backups and PITR |
+| Analytics | Faster analytical queries |
+| AI | Native vector and AI integration |
+| Security | IAM, encryption and private networking |
+| Operations | Managed maintenance and monitoring |
+
 ## Example alerting scenarios:
 - CPU utilization remains above 85%.
 - Database connections approach configured limits.
