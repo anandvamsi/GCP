@@ -1,4 +1,4 @@
-#Cloud SQL
+# Cloud SQL
 
 Google Cloud SQL is a fully managed relational database service provided by Google Cloud.
 
@@ -17,3 +17,18 @@ Understand Cloud SQL architecture
 - Standby instance.
 - Read replicas.
 - Persistent storage
+
+
+## Limitations of Cloud SQL
+- Read replica replication lag
+- Cloud SQL regional HA protects against qualifying zonal failures within a region. It does not automatically provide complete cross-region disaster recovery.
+- Connection limits
+- Limited analytical query acceleration
+- Cloud SQL has limits on
+
+## When should you avoid Cloud SQL
+- Extremely demanding PostgreSQL transactions
+- Large analytical workloads
+- Multi-region active-active database writes
+- Very large AI vector-search workloads
+- Highly customized database engine
