@@ -53,15 +53,24 @@ Faster knowledge discovery and reduced need to maintain separate systems for eve
 9. Monitor database costs.
 
 ## Monitoring and operational management
-As a cloud infrastructure engineer, these are the important metrics to monitor.
-Metric:- 	Why it matters
-CPU utilization:- 	Detect database compute saturation
-Memory utilization:- 	Identify memory pressure
-Database connections:- 	Detect connection exhaustion
-Query latency:- 	Identify slow SQL queries
-Transaction throughput:-	Understand workload volume
-Replication lag:-	Identify read replica delays
-Storage utilization:-	Track database growth
-Backup status:-	Ensure recoverability
-Failover events:-	Track availability incidents
-Deadlocks	Identify transaction contention
+
+| Metric | Why it matters |
+|---|---|
+| CPU utilization | Detect database compute saturation |
+| Memory utilization | Identify memory pressure |
+| Database connections | Detect connection exhaustion |
+| Query latency | Identify slow SQL queries |
+| Transaction throughput | Understand workload volume |
+| Replication lag | Identify read replica delays |
+| Storage utilization | Track database growth |
+| Backup status | Ensure recoverability |
+| Failover events | Track availability incidents |
+| Deadlocks | Identify transaction contention |
+
+
+## Example alerting scenarios:
+- CPU utilization remains above 85%.
+- Database connections approach configured limits.
+- Query latency increases significantly.
+- Backup operation fails.
+- Replication lag exceeds your threshold.
